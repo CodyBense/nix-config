@@ -70,6 +70,7 @@
       "wheel"
       "input"
       "audio"
+      "dialout"
     ];
     packages = with pkgs; [
       #  thunderbird
