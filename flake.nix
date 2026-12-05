@@ -141,6 +141,7 @@
             ./hosts/maul/configuration.nix
             nixarr.nixosModules.default
             goeather.nixosModules.default
+            humidity-tracker-darwin.default
             home-manager.nixosModules.home-manager
             {
               home-manager.extraSpecialArgs = {
