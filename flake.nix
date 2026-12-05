@@ -37,7 +37,7 @@
     cdl-stats.url = "github:CodyBense/cdl-stats";
     goeather.url = "github:CodyBense/goeather";
     project-create.url = "github:CodyBense/project-create";
-    humidity-tracker-darwin.url = "github:CodyBense/humidity-tracker-darwin";
+    environment-tracker-darwin.url = "github:CodyBense/environment-tracker-darwin";
 
     # oxwm = {
     #   url = "github:tonybanters/oxwm";
@@ -56,7 +56,7 @@
       goeather,
       project-create,
       umbriel,
-      humidity-tracker-darwin,
+      environment-tracker-darwin,
       # oxwm,
       ...
     }@inputs:
@@ -141,7 +141,7 @@
             ./hosts/maul/configuration.nix
             nixarr.nixosModules.default
             goeather.nixosModules.default
-            humidity-tracker-darwin.nixosModules.default
+            environment-tracker-darwin.nixosModules.default
             home-manager.nixosModules.home-manager
             {
               home-manager.extraSpecialArgs = {

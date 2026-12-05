@@ -9,11 +9,11 @@
   imports = [
     # ./actual.nix
     ./databases.nix
+    ./environment-tracker-darwin.nix
     # ./freshrss.nix
     ./goeather.nix
     # ./grocy.nix
     ./home-assistant/docker-compose.nix
-    ./humidity-tracker-darwin.nix
     ./immich.nix
     ./minecraft.nix
     ./n8n.nix
