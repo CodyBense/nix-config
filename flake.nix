@@ -37,6 +37,7 @@
     cdl-stats.url = "github:CodyBense/cdl-stats";
     goeather.url = "github:CodyBense/goeather";
     project-create.url = "github:CodyBense/project-create";
+    humidity-tracker-darwin.url = "github:CodyBense/humidity-tracker-darwin";
 
     # oxwm = {
     #   url = "github:tonybanters/oxwm";
@@ -55,6 +56,7 @@
       goeather,
       project-create,
       umbriel,
+      humidity-tracker-darwin,
       # oxwm,
       ...
     }@inputs:
