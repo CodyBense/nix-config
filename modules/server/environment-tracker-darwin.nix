@@ -1,6 +1,6 @@
 { ... }:
 {
-  services.humidity-tracker-darwin = {
+  services.environment-tracker-darwin = {
     enable = true;
     port = 8001;
     database.name = "darwin";
