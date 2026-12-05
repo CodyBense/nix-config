@@ -13,6 +13,7 @@
     ./goeather.nix
     # ./grocy.nix
     ./home-assistant/docker-compose.nix
+    ./humidity-tracker-darwin.nix
     ./immich.nix
     ./minecraft.nix
     ./n8n.nix
