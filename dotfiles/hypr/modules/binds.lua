@@ -126,8 +126,8 @@ local globalAppBinds = {
 
 
     ---- Move windows
-    { key = { "H" },         dispatch = hl.dsp.focus({ direction = "left" }) },
-    { key = { "L" },         dispatch = hl.dsp.focus({ direction = "right" }) },
+    { key = { "H" },         dispatch = hl.dsp.layout("focus l") },
+    { key = { "L" },         dispatch = hl.dsp.layout("focus r") },
     { key = { "SHIFT + H" }, dispatch = hl.dsp.layout("swapcol l") },
     { key = { "SHIFT + L" }, dispatch = hl.dsp.layout("swapcol r") },
     {
