@@ -86,6 +86,12 @@
     "flakes"
   ];
 
+  # Limit number of jobs and cores used during a rebuild
+  nix.settings = {
+      max-jobs = 2;
+      cores = 3;
+  };
+
   # nix.settings = {
   #   substituters = [ "https://hyprland.cachix.org" ];
   #   trusted-substituters = [ "https://hyprland.cachix.org" ];
