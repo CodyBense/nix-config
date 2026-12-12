@@ -24,6 +24,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    sops-nix = {
+      url = "github:Mic92/sops-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     cdl-stats.url = "github:CodyBense/cdl-stats";
     goeather.url = "github:CodyBense/goeather";
     project-create.url = "github:CodyBense/project-create";
@@ -46,6 +51,7 @@
       project-create,
       umbriel,
       environment-tracker-darwin,
+      sops-nix,
       # oxwm,
       ...
     }@inputs:
@@ -66,6 +72,7 @@
           modules = [
             ./hosts/revan/configuration.nix
             ./modules/desktop/noctalia.nix
+            sops-nix.nixosModules.sops
             # oxwm.nixosModules.default
             # {
             #   services.xserver = {
