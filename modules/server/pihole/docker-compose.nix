@@ -82,4 +82,9 @@
     };
     wantedBy = [ "multi-user.target" ];
   };
+
+  services.resolved = {
+    enable = true;
+    settings.Resolve.DNSStubListener = "no";
+  };
 }
