@@ -17,11 +17,6 @@
 
     umbriel.url = "github:noctalia-dev/umbriel/cachix";
 
-    nixarr = {
-      url = "github:rasmus-kirk/nixarr";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     helium = {
       url = "github:AlvaroParker/helium-nix";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -50,7 +45,6 @@
       self,
       nixpkgs,
       home-manager,
-      nixarr,
       hyprland,
       cdl-stats,
       goeather,
@@ -115,7 +109,6 @@
           };
           modules = [
             ./hosts/pikachu/configuration.nix
-            nixarr.nixosModules.default
             home-manager.nixosModules.home-manager
             {
               home-manager.extraSpecialArgs = {
@@ -139,7 +132,6 @@
           };
           modules = [
             ./hosts/maul/configuration.nix
-            nixarr.nixosModules.default
             goeather.nixosModules.default
             environment-tracker-darwin.nixosModules.default
             home-manager.nixosModules.home-manager
