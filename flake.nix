@@ -17,11 +17,6 @@
 
     umbriel.url = "github:noctalia-dev/umbriel/cachix";
 
-    helium = {
-      url = "github:AlvaroParker/helium-nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     hyprland.url = "github:hyprwm/Hyprland";
 
     compose2nix = {
@@ -71,13 +66,6 @@
           modules = [
             ./hosts/revan/configuration.nix
             ./modules/desktop/noctalia.nix
-            # {
-            #   nixpkgs.overlays = [
-            #     (final: prev: {
-            #       helium-browser = final.callPackage ./pkgs/helium-browser.nix { };
-            #     })
-            #   ];
-            # }
             # oxwm.nixosModules.default
             # {
             #   services.xserver = {

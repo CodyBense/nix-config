@@ -130,8 +130,6 @@
     gnupg
     grimblast
     gum
-    inputs.helium.packages.${system}.default
-    # helium-browser
     imv
     jq
     jqp
@@ -157,8 +155,6 @@
     unzip
     usbutils
     vlc
-    viber
-    vivaldi
     waybar
     wf-recorder
     wget
@@ -168,7 +164,6 @@
     yazi
     zathura
     zathuraPkgs.zathura_pdf_mupdf
-    zellij
     zoxide
   ];
 
