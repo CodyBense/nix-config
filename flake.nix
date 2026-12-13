@@ -109,7 +109,7 @@
             inherit username;
           };
           modules = [
-            ./hosts/revan/configuration.nix
+            ./hosts/anakin/configuration.nix
             ./modules/desktop/noctalia.nix
             sops-nix.nixosModules.sops
             home-manager.nixosModules.home-manager
