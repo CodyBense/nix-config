@@ -581,6 +581,22 @@
         "type": "github"
       }
     },
+    "mkdocs-catppuccin": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1767028711,
+        "narHash": "sha256-YVIZAtQT2B4Xs2sBaszvyyukm+1klCJdRpsc/BYV1gw=",
+        "owner": "ruslanlap",
+        "repo": "mkdocs-catppuccin",
+        "rev": "fd8ac6106b5b6d32922cd80cbc3d221622a17408",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ruslanlap",
+        "repo": "mkdocs-catppuccin",
+        "type": "github"
+      }
+    },
     "nix-pre-commit": {
       "inputs": {
         "flake-utils": "flake-utils",
@@ -601,6 +617,29 @@
       "original": {
         "owner": "jmgilman",
         "repo": "nix-pre-commit",
+        "type": "github"
+      }
+    },
+    "nixflix": {
+      "inputs": {
+        "mkdocs-catppuccin": "mkdocs-catppuccin",
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "treefmt-nix": "treefmt-nix",
+        "vpn-confinement": "vpn-confinement"
+      },
+      "locked": {
+        "lastModified": 1797120282,
+        "narHash": "sha256-UDSu8QpxIKBYQysjSHrCIlc0VqddC4vHF1lipEEkrJ8=",
+        "owner": "kiriwalawren",
+        "repo": "nixflix",
+        "rev": "a5a0a1c05e2ce9c185c642bb5f9deb4a4b8483bc",
+        "type": "github"
+      },
+      "original": {
+        "owner": "kiriwalawren",
+        "repo": "nixflix",
         "type": "github"
       }
     },
@@ -817,6 +856,7 @@
         "goeather": "goeather",
         "home-manager": "home-manager",
         "hyprland": "hyprland",
+        "nixflix": "nixflix",
         "nixpkgs": "nixpkgs_5",
         "nixpkgs-stable": "nixpkgs-stable",
         "noctalia": "noctalia",
@@ -905,6 +945,27 @@
         "type": "github"
       }
     },
+    "treefmt-nix": {
+      "inputs": {
+        "nixpkgs": [
+          "nixflix",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796276933,
+        "narHash": "sha256-E2C564piKu5af5zZVZh2xQjz/eH45Dj8o8xRGfzT5L0=",
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "rev": "6a8b297e5511e51b6da5b6c72de8ff85aba1dcaf",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "type": "github"
+      }
+    },
     "umbriel": {
       "inputs": {
         "nixpkgs": "nixpkgs_7",
@@ -922,6 +983,21 @@
         "owner": "noctalia-dev",
         "ref": "cachix",
         "repo": "umbriel",
+        "type": "github"
+      }
+    },
+    "vpn-confinement": {
+      "locked": {
+        "lastModified": 1794523109,
+        "narHash": "sha256-AwEm7+NWkEgyZsKLlR3a0qU/V0uIirwCuxSLpmAiufA=",
+        "owner": "Maroka-chan",
+        "repo": "VPN-Confinement",
+        "rev": "eeab5446fdbba273905da915805db665524abda6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Maroka-chan",
+        "repo": "VPN-Confinement",
         "type": "github"
       }
     },

@@ -29,6 +29,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    nixflix = {
+        url = "github:kiriwalawren/nixflix";
+        inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     cdl-stats.url = "github:CodyBense/cdl-stats";
     goeather.url = "github:CodyBense/goeather";
     project-create.url = "github:CodyBense/project-create";
@@ -52,6 +57,7 @@
       umbriel,
       environment-tracker-darwin,
       sops-nix,
+      nixflix,
       # oxwm,
       ...
     }@inputs:
@@ -129,6 +135,7 @@
             ./hosts/maul/configuration.nix
             goeather.nixosModules.default
             environment-tracker-darwin.nixosModules.default
+            nixflix.nixosModules.default
             home-manager.nixosModules.home-manager
             {
               home-manager.extraSpecialArgs = {
