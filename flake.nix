@@ -102,6 +102,31 @@
         };
       };
       nixosConfigurations = {
+        "anakin" = nixpkgs.lib.nixosSystem {
+          specialArgs = {
+            inherit system;
+            inherit inputs;
+            inherit username;
+          };
+          modules = [
+            ./hosts/revan/configuration.nix
+            ./modules/desktop/noctalia.nix
+            sops-nix.nixosModules.sops
+            home-manager.nixosModules.home-manager
+            {
+              home-manager.extraSpecialArgs = {
+                inherit inputs;
+                inherit username;
+              };
+              home-manager.useGlobalPkgs = true;
+              home-manager.useUserPackages = true;
+              home-manager.backupFileExtension = "backup";
+              home-manager.users."cody" = ./modules/home-manager;
+            }
+          ];
+        };
+      };
+      nixosConfigurations = {
         "pikachu" = nixpkgs.lib.nixosSystem {
           specialArgs = {
             inherit system;
