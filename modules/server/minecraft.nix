@@ -1,4 +1,10 @@
-{ config, lib, pkgs, username, ... }:
+{
+  config,
+  lib,
+  pkgs,
+  username,
+  ...
+}:
 
 {
   services.minecraft-server = {
@@ -17,5 +23,7 @@
       level-seed = "4";
       # level-name = "vanilla";
     };
+
+    openFirewall = true;
   };
 }
