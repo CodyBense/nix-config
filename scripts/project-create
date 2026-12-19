@@ -51,10 +51,13 @@ projectCreate() {
         ;;
     python)
         echo '{{ Color "99" " Creating a python project "}}' | gum format -t template
+        notify-send "creating python project"
         echo
         printf '{{ Color "99" " Creating project @ %s/%s "}}' "$parentDir" "$projectName" | gum format -t template
+        notify-send "creating project @ $parentDir/$projectName"
         echo
         uv init "$parentDir"/"$projectName"
+        notify-send "created project"
         ;;
     bash)
         echo '{{ Color "99" " Creating a bash project "}}' | gum format -t template
@@ -107,13 +110,6 @@ main() {
     languageChoice=$(gum choose go rust zig c python bash other)
 
     projectCreate "$languageChoice" "$paretDir" "$projectName"
-
-    echo '{{ Color "99" " Do you want to launch the project "}}' | gum format -t template
-    sleep 1
-    # gum confirm && launchProject "$parentdir" "$projectname" || exit
-    if gum confirm; then
-        launchProject "$parentDir" "$projectName"
-    fi
 }
 
 main
