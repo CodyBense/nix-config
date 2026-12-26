@@ -15,6 +15,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    yami = {
+      url = "github:Trendorin/yami";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     umbriel.url = "github:noctalia-dev/umbriel/cachix";
 
     hyprland.url = "github:hyprwm/Hyprland";
@@ -30,8 +35,8 @@
     };
 
     nixflix = {
-        url = "github:kiriwalawren/nixflix";
-        inputs.nixpkgs.follows = "nixpkgs";
+      url = "github:kiriwalawren/nixflix";
+      inputs.nixpkgs.follows = "nixpkgs";
     };
 
     cdl-stats.url = "github:CodyBense/cdl-stats";
@@ -58,6 +63,7 @@
       environment-tracker-darwin,
       sops-nix,
       nixflix,
+      yami,
       # oxwm,
       ...
     }@inputs:
@@ -79,6 +85,7 @@
             ./hosts/revan/configuration.nix
             ./modules/desktop/noctalia.nix
             sops-nix.nixosModules.sops
+            yami.nixosModules.default
             # oxwm.nixosModules.default
             # {
             #   services.xserver = {
