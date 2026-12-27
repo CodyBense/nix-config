@@ -14,6 +14,7 @@
     ./kanata.nix
     ./networking.nix
     # ./niri.nix
+    ./noctalia.nix
     ./storage.nix
     ./umbriel.nix
     ./virtualisation.nix

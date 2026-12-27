@@ -83,9 +83,7 @@
           };
           modules = [
             ./hosts/revan/configuration.nix
-            ./modules/desktop/noctalia.nix
             sops-nix.nixosModules.sops
-            yami.nixosModules.default
             # oxwm.nixosModules.default
             # {
             #   services.xserver = {
@@ -117,7 +115,6 @@
           };
           modules = [
             ./hosts/anakin/configuration.nix
-            ./modules/desktop/noctalia.nix
             sops-nix.nixosModules.sops
             home-manager.nixosModules.home-manager
             {
