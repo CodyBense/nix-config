@@ -51,6 +51,10 @@
   :ensure t
   :mode "\\.lua\\'")
 
+(use-package arduino-mode
+  :ensure t
+  :mode "\\.ino\\'")
+
 ;; YASNIPPET
 ;; No :defer — yas-global-mode must be live before the first eglot buffer
 ;; opens or yasnippet-capf serves nothing on first completion attempt.
@@ -103,7 +107,8 @@
          (zig-mode       . eglot-ensure)
          (lua-mode       . eglot-ensure)
          (bash-ts-mode . eglot-ensure)
-	     (rust-mode . eglot-ensure))
+	     (rust-mode . eglot-ensure)
+         (arduino-mode . eglot-ensure))
   :custom
   (eglot-autoshutdown       t)
   (eglot-events-buffer-size 0)
