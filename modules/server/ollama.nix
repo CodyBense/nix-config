@@ -16,6 +16,7 @@
       "deepseek-r1:7b"
       "qwen3.5:9b"
       "gemma4:12b"
+      "qwen4:35b-a3b"
     ];
     host = "0.0.0.0";
     port = 11434;
