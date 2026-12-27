@@ -18,6 +18,9 @@
       "gemma4:12b"
       "qwen4:35b-a3b"
     ];
+    environmentVariables = {
+      OLLAMA_CONTEXT_LENGTH = "8192";
+    };
     host = "0.0.0.0";
     port = 11434;
   };
