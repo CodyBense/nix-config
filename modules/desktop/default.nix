@@ -17,5 +17,6 @@
     ./storage.nix
     ./umbriel.nix
     ./virtualisation.nix
+    ./yami.nix
   ];
 }
