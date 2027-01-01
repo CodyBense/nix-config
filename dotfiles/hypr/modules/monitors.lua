@@ -15,7 +15,7 @@ if Hostname == "revan" then
     })
 elseif Hostname == "anakin" then
     hl.monitor({
-        output = "DP-3",
+        output = "HDMI-A-1",
         position = "1920x0",
         mode = "2560x1440@60",
         scale = "1",
