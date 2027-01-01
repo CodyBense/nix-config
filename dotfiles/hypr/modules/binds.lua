@@ -196,7 +196,7 @@ anakinAppBinds = {
     { key = { "C" },         dispatch = "yami open clipboard" },
     { key = { "PERIOD" },    dispatch = "noctalia msg panel-toggle launcher /emo" },
     { key = { "N" },         dispatch = "yami open cal" },
-    { key = { "CTRL + S" },         dispatch = "yami open screenshot" },
+    { key = { "CTRL + C" },         dispatch = "yami open screenshot" },
 }
 
 -- Workspace switch keys
