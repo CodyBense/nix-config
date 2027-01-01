@@ -6,7 +6,6 @@
 }:
 
 {
-  boot.initrd.systemd.enable = true;
   powerManagement.enable = true;
   swapDevices = [
     {
