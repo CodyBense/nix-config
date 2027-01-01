@@ -13,6 +13,14 @@ if Hostname == "revan" then
         scale = "1",
         transform = 2,
     })
+elseif Hostname == "anakin" then
+    hl.monitor({
+        output = "DP-3",
+        position = "1920x0",
+        mode = "2560x1440@60",
+        scale = "1",
+        transform = 2,
+    })
 else
     hl.monitor({
         output = "DP-2",
