@@ -167,6 +167,8 @@
     zoxide
   ];
 
+  services.openssh.enable = true;
+
   services.udev.extraRules = ''
     # This rule was added by Solaar.
     #
