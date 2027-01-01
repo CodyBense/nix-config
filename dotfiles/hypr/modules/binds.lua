@@ -180,8 +180,64 @@ local globalAppBinds = {
 
 }
 
+revanAppBinds = {
+    -- Launcher
+    { key = { "SPACE" },     dispatch = "noctalia msg panel-toggle launcher" },
+    { key = { "BACKSPACE" }, dispatch = "noctalia msg panel-toggle session" },
+    { key = { "C" },         dispatch = "noctalia msg panel-toggle clipboard" },
+    { key = { "PERIOD" },    dispatch = "noctalia msg panel-toggle launcher /emo" },
+    { key = { "N" },         dispatch = "noctalia msg panel-toggle control-center notifications" },
+}
+
+anakinAppBinds = {
+    -- Launcher
+    { key = { "SPACE" },     dispatch = "yami open launcher" },
+    { key = { "BACKSPACE" }, dispatch = "yami open power" },
+    { key = { "C" },         dispatch = "yami open clipboard" },
+    { key = { "PERIOD" },    dispatch = "noctalia msg panel-toggle launcher /emo" },
+    { key = { "N" },         dispatch = "yami open calendar" },
+}
+
 -- Workspace switch keys
 for _, bind in ipairs(globalAppBinds) do
+    local modBind = bind.mod or mainMod
+    local command
+    if type(bind.dispatch) ~= "string" then
+        command = bind.dispatch
+    else
+        command = hl.dsp.exec_cmd(bind.dispatch)
+    end
+    local opts = {}
+    if bind.opts then
+        opts = bind.opts
+    end
+    if bind.key[keybindIndex] then
+        hl.bind(modBind .. bind.key[keybindIndex], command, opts)
+    else
+        hl.bind(modBind .. bind.key[1], command)
+    end
+end
+
+for _, bind in ipairs(revanAppBinds) do
+    local modBind = bind.mod or mainMod
+    local command
+    if type(bind.dispatch) ~= "string" then
+        command = bind.dispatch
+    else
+        command = hl.dsp.exec_cmd(bind.dispatch)
+    end
+    local opts = {}
+    if bind.opts then
+        opts = bind.opts
+    end
+    if bind.key[keybindIndex] then
+        hl.bind(modBind .. bind.key[keybindIndex], command, opts)
+    else
+        hl.bind(modBind .. bind.key[1], command)
+    end
+end
+
+for _, bind in ipairs(anakinAppBinds) do
     local modBind = bind.mod or mainMod
     local command
     if type(bind.dispatch) ~= "string" then
