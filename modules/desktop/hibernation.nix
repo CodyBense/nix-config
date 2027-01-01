@@ -6,8 +6,7 @@
 }:
 
 {
-  boot.kernelParams = [ "resume_offset=47802368" ];
-  boot.resumeDevice = "/dev/disk/by-uuid/221444e9-468e-4de0-9bbe-9d19e75ed0e4";
+  boot.initrd.systemd.enable = true;
   powerManagement.enable = true;
   swapDevices = [
     {
